@@ -14,3 +14,9 @@
 | `repro/vacant_replay.py` | 离线回放脚本，第一个参数是停机截图 |
 
 昵称和 Windows 用户名已替换。
+
+## 新增的回放
+
+`repro/summon_replay.py` 是二次读取的用例，包括「小召唤物初扫误读为空、点击没生效」。参数依次是停机截图和 `images/drawn-no-summon.png`。
+
+`drawn-no-summon.png` 是画出来的，不是实机画面：用 `repro/draw.py` 把第 7 格的空冰砖贴到第 10 格上。
