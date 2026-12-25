@@ -15,3 +15,7 @@
 | `repro/replay_equip.py` | 离线回放脚本。路径按本机写死，使用前要改 |
 
 昵称和 Windows 用户名已替换。
+
+## 新增的回放
+
+`repro/replay_settle.py` 是没有看到装备结果的用例，`replay_review.py` 是评审提到的用例，`replay_effects.py` 检查各种消耗效果。路径按本机写死，使用前要改。替换弹窗和整备结束的过渡画面是画出来的，不是实机画面。
