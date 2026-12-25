@@ -52,3 +52,7 @@ python -B .local\replay_routes.py A
 要看修复前的表现，把 `PYTHONPATH` 的第一项换成一份 `main` 的工作区（需要装好识别模型，并有 `config.yaml`），并在那个目录里运行同一个脚本。脚本里的证据目录、截图目录和权重路径写死为本机路径，换机器要改。
 
 停机前的那次商店读取、持有物扫描、拖拽回执和免费干员的确认点击没有画面，回放里用日志记录或构造的结果代替。L 和 P 两例的普通决策、Q 和 R 两例的回合结束用占位代替。其余的流程、商店识别、刷新失败和策略选择都是真实执行。
+
+## 读取始终没写入账本的回放
+
+`repro/replay_uncommitted.py` 回放持有物读取一直无法写入账本的情况，包括收尾、普通决策和整备席补位三个入口。`evidence/uncommitted-main.txt`、`uncommitted-bc58f51.txt`、`uncommitted-final.txt` 分别是 main、上一版和现在的输出。上一版在收尾时 6 步都在重读商店，现在读一次就结束回合。

@@ -18,4 +18,8 @@
 
 ## 新增的回放
 
-`repro/replay_settle.py` 是没有看到装备结果的用例，`replay_review.py` 是评审提到的用例，`replay_effects.py` 检查各种消耗效果。路径按本机写死，使用前要改。替换弹窗和整备结束的过渡画面是画出来的，不是实机画面。
+`repro/replay_settle.py` 是没有看到装备结果的用例，`replay_review.py` 是前几轮评审提到的用例，`replay_effects.py` 检查各种消耗效果。
+
+`replay_keep.py` 是未确认记录的用例：停机、存档、继续对局后记录仍在，以及同名金装数量变化。`settle_rows.py` 用手写的读取结果检查结算规则。
+
+路径按本机写死，使用前要改。替换弹窗和整备结束的过渡画面是画出来的，不是实机画面。
